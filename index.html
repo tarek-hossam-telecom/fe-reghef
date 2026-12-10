@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>في رغيف · كفر الدوار</title>
+<meta name="description" content="في رغيف كفر الدوار. مشويات على الفحم وحواوشي ورول. اطلب على 01288880306">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0d0b0a; --panel:#17120f; --line:#2b231d; --sand:#d8c5a5;
+  --red:#d5232b; --red-d:#a5161d; --white:#fff; --muted:#9d9187; --soft:#f0eae3;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--soft);
+  font-family:'Tajawal','Noto Kufi Arabic',system-ui,sans-serif;line-height:1.65;font-size:16px}
+
+/* HERO */
+.hero{background:var(--bg)}
+.hero-img{position:relative;height:clamp(240px,60vw,340px);overflow:hidden}
+.hero-img img{width:100%;height:100%;object-fit:cover;object-position:center 54%;display:block}
+.hero-img::after{content:"";position:absolute;inset:0;
+  background:linear-gradient(180deg,rgba(0,0,0,.05) 0%,rgba(10,10,10,0) 40%,rgba(13,11,10,.55) 74%,rgba(13,11,10,.95) 92%,#0d0b0a 100%)}
+.hero-body{position:relative;z-index:2;padding:10px 20px 26px;text-align:center}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.tag{margin:0;font-size:26px;font-weight:900;color:#fff;line-height:1.32;letter-spacing:-.4px}
+.tag span{color:var(--red)}
+.addr{font-size:12.5px;color:#b8a99a;margin-top:9px;letter-spacing:.2px}
+.cta{display:flex;gap:10px;justify-content:center;margin-top:20px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 22px;
+  border-radius:12px;font-weight:700;font-size:15px;text-decoration:none;border:1px solid transparent}
+.btn-red{background:var(--red);color:#fff;box-shadow:0 12px 28px -12px rgba(213,35,43,.95)}
+.btn-line{border-color:rgba(255,255,255,.35);color:#fff;background:rgba(255,255,255,.06)}
+
+/* NAV */
+nav{position:sticky;top:0;z-index:30;display:flex;gap:8px;overflow-x:auto;padding:12px 14px;
+  scrollbar-width:none;background:rgba(13,11,10,.94);border-bottom:1px solid var(--line);
+  backdrop-filter:blur(12px)}
+nav::-webkit-scrollbar{display:none}
+nav a{flex:0 0 auto;font-size:13.5px;font-weight:700;color:var(--muted);text-decoration:none;
+  padding:8px 15px;border-radius:999px;border:1px solid var(--line)}
+nav a:active,nav a:hover{color:#fff;background:var(--red);border-color:var(--red)}
+
+/* FEATURE */
+.feature{margin:22px 16px 0;border-radius:18px;overflow:hidden;position:relative;
+  border:1px solid var(--line);max-width:648px}
+.feature img{width:100%;height:230px;object-fit:cover;display:block}
+.feature span{position:absolute;inset-inline:0;bottom:0;padding:34px 16px 15px;font-weight:700;font-size:15.5px;
+  background:linear-gradient(180deg,transparent,rgba(0,0,0,.85));color:#fff}
+
+main{padding:26px 16px 110px;max-width:680px;margin:0 auto}
+section{margin-bottom:32px;scroll-margin-top:68px}
+.sh{display:flex;align-items:center;gap:10px;margin:0 0 14px}
+.sh h2{font-size:21px;font-weight:900;margin:0;color:#fff;white-space:nowrap;letter-spacing:-.3px}
+.sh b{width:8px;height:8px;background:var(--red);transform:rotate(45deg);flex:0 0 auto;box-shadow:0 0 0 4px rgba(213,35,43,.12)}
+.sh i{flex:1;height:1px;background:linear-gradient(90deg,rgba(216,197,165,.35),transparent)}
+
+ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+li{display:flex;justify-content:space-between;align-items:center;gap:14px;
+  padding:13px 16px;border-radius:12px;
+  background:linear-gradient(180deg,#191410,#151110);border:1px solid var(--line)}
+.nm{font-size:15.5px;font-weight:500;color:#f2ece5}
+.pr{font-weight:900;font-size:17px;color:#fff;white-space:nowrap;letter-spacing:.3px}
+
+.duo .pr{display:flex;align-items:baseline;gap:7px;font-size:15.5px}
+.duo .pr em{font-style:normal;font-size:10px;color:#8d8175;font-weight:700;letter-spacing:.4px;margin-inline-end:6px}
+.note{text-align:center;font-size:12px;color:#8d8175;margin-top:16px;letter-spacing:.4px}
+footer{position:fixed;left:0;right:0;bottom:0;z-index:40;padding:12px 16px 16px;
+  background:linear-gradient(180deg,rgba(13,11,10,0),rgba(13,11,10,.96) 34%)}
+footer .btn{width:100%;max-width:520px;margin:0 auto;display:flex}
+@media(min-width:600px){ .hero-img{height:340px} .tag{font-size:30px} }
+
+.contact .cbox{padding:22px 18px;border-radius:14px;border:1px solid var(--line);
+  background:linear-gradient(180deg,#191410,#151110);text-align:center}
+.cl{margin:0 0 8px;font-size:14px;color:#c3b5a6;line-height:1.7}
+.cline{display:inline-block;font-size:26px;font-weight:900;color:#fff;text-decoration:none;letter-spacing:.5px;direction:ltr}
+.cta2{display:flex;gap:10px;justify-content:center;margin-top:18px;flex-wrap:wrap}
+
+@media(min-width:860px){
+  .hero-img{height:460px}
+  .tag{font-size:34px}
+  .addr{font-size:14px}
+  nav{justify-content:center;gap:10px}
+  main{max-width:940px;padding-top:36px}
+  section ul{grid-template-columns:1fr 1fr;gap:10px}
+  .sh h2{font-size:24px}
+  footer{display:none}
+  main{padding-bottom:60px}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-img"><img src="shop_front.jpg" alt="واجهة في رغيف · كفر الدوار"></div>
+  <div class="hero-body">
+    <h1 class="sr">في رغيف · كفر الدوار</h1>
+    <p class="tag">مشويات على <span>الفحم</span><br>حواوشي · رول · فتة</p>
+    <p class="addr">كفر الدوار · شارع الحدائق · برج الصفوة · قبل المطافي</p>
+    <div class="cta">
+      <a class="btn btn-red" href="https://wa.me/201288880306">اطلب على واتساب</a>
+      <a class="btn btn-line" href="tel:01288880306">01288880306</a>
+    </div>
+  </div>
+</header>
+
+<nav>
+  <a href="#sand">ساندوتشات</a>
+  <a href="#roll">رول</a>
+  <a href="#fatta">فتة</a>
+  <a href="#hawawshi">حواوشي</a>
+  <a href="#chicken">دجاج</a>
+  <a href="#meals">وجبات</a>
+  <a href="#weight">أوزان</a>
+  <a href="#burger">برجر</a>
+  <a href="#drinks">مشاريب</a>
+  <a href="#extras">إضافات</a>
+</nav>
+
+
+<main>
+<section id="sand">
+  <div class="sh"><b></b><h2>ساندوتشات</h2><i></i></div>
+  <ul>
+    <li><span class="nm">ساندوتش كفتة</span><span class="pr">45</span></li>
+    <li><span class="nm">ساندوتش كفتة دبل</span><span class="pr">80</span></li>
+    <li><span class="nm">ساندوتش كفتة فراخ</span><span class="pr">45</span></li>
+    <li><span class="nm">ساندوتش لحمة مشوية</span><span class="pr">75</span></li>
+    <li><span class="nm">ساندوتش شيش عادي</span><span class="pr">45</span></li>
+    <li><span class="nm">ساندوتش شيش رانش</span><span class="pr">50</span></li>
+    <li><span class="nm">ساندوتش طرب</span><span class="pr">80</span></li>
+    <li><span class="nm">ساندوتش سجق</span><span class="pr">40</span></li>
+    <li><span class="nm">ساندوتش كبدة مشوية</span><span class="pr">40</span></li>
+    <li><span class="nm">ساندوتش بانية مشوي</span><span class="pr">50</span></li>
+    <li><span class="nm">ساندوتش قلبوظة</span><span class="pr">60</span></li>
+  </ul>
+</section>
+
+<section id="roll">
+  <div class="sh"><b></b><h2>رول على الفحم</h2><i></i></div>
+  <ul>
+    <li><span class="nm">رول كفتة</span><span class="pr">90</span></li>
+    <li><span class="nm">رول فروج</span><span class="pr">90</span></li>
+    <li><span class="nm">رول شيش</span><span class="pr">90</span></li>
+    <li><span class="nm">رول شاورما دجاج</span><span class="pr">90</span></li>
+    <li><span class="nm">رول شاورما لحمة</span><span class="pr">120</span></li>
+  </ul>
+</section>
+
+<section id="fatta">
+  <div class="sh"><b></b><h2>فتة</h2><i></i></div>
+  <ul>
+    <li><span class="nm">فتة شاورما دجاج</span><span class="pr">120</span></li>
+    <li><span class="nm">فتة كفتة</span><span class="pr">120</span></li>
+    <li><span class="nm">فتة شيش</span><span class="pr">120</span></li>
+  </ul>
+</section>
+
+<section id="hawawshi">
+  <div class="sh"><b></b><h2>حواوشي على الفحم</h2><i></i></div>
+  <ul>
+    <li><span class="nm">حواوشي لحمة</span><span class="pr">50</span></li>
+    <li><span class="nm">حواوشي لحمة ميكس جبن</span><span class="pr">70</span></li>
+    <li><span class="nm">حواوشي لحمة وش جبن</span><span class="pr">70</span></li>
+    <li><span class="nm">حواوشي سجق</span><span class="pr">60</span></li>
+    <li><span class="nm">حواوشي سجق ميكس جبن</span><span class="pr">70</span></li>
+    <li><span class="nm">حواوشي سجق وش جبن</span><span class="pr">70</span></li>
+    <li><span class="nm">حواوشي ميكس لحوم</span><span class="pr">80</span></li>
+    <li><span class="nm">حواوشي ميكس لحمة وسجق</span><span class="pr">60</span></li>
+  </ul>
+</section>
+
+<section id="chicken">
+  <div class="sh"><b></b><h2>دجاج مشوي</h2><i></i></div>
+  <ul>
+    <li><span class="nm">فرخة مسحب على الفحم</span><span class="pr">340</span></li>
+    <li><span class="nm">نص مسحب على الفحم</span><span class="pr">190</span></li>
+    <li><span class="nm">فرخة على الفحم</span><span class="pr">330</span></li>
+    <li><span class="nm">نص فرخة على الفحم</span><span class="pr">180</span></li>
+    <li><span class="nm">ربع ورك على الفحم</span><span class="pr">100</span></li>
+    <li><span class="nm">ربع صدر على الفحم</span><span class="pr">120</span></li>
+    <li><span class="nm">فرخة تندوري</span><span class="pr">340</span></li>
+    <li><span class="nm">نص فرخة تندوري</span><span class="pr">190</span></li>
+  </ul>
+</section>
+
+<section id="meals">
+  <div class="sh"><b></b><h2>وجبات</h2><i></i></div>
+  <ul>
+    <li><span class="nm">وجبة كفتة</span><span class="pr">145</span></li>
+    <li><span class="nm">وجبة شيش</span><span class="pr">140</span></li>
+    <li><span class="nm">وجبة بانية</span><span class="pr">145</span></li>
+    <li><span class="nm">وجبة كفتة وشيش</span><span class="pr">160</span></li>
+    <li><span class="nm">وجبة دجاج مشوي</span><span class="pr">180</span></li>
+    <li><span class="nm">وجبة ميكس جريل</span><span class="pr">260</span></li>
+    <li><span class="nm">وجبة وينجز</span><span class="pr">150</span></li>
+  </ul>
+</section>
+
+<section id="weight">
+  <div class="sh"><b></b><h2>الأوزان</h2><i></i></div>
+  <ul class="duo">
+    <li><span class="nm">كفتة</span><span class="pr"><span>600</span><em>كيلو</em><span>350</span><em>نص</em></span></li>
+    <li><span class="nm">لحمة مشوية</span><span class="pr"><span>850</span><em>كيلو</em><span>450</span><em>نص</em></span></li>
+    <li><span class="nm">سجق مشوي</span><span class="pr"><span>450</span><em>كيلو</em><span>240</span><em>نص</em></span></li>
+    <li><span class="nm">طرب مشوي</span><span class="pr"><span>850</span><em>كيلو</em><span>450</span><em>نص</em></span></li>
+    <li><span class="nm">كبدة مشوية</span><span class="pr"><span>430</span><em>كيلو</em><span>220</span><em>نص</em></span></li>
+    <li><span class="nm">شيش طاووق</span><span class="pr"><span>550</span><em>كيلو</em><span>280</span><em>نص</em></span></li>
+    <li><span class="nm">بانية مشوي</span><span class="pr"><span>550</span><em>كيلو</em><span>280</span><em>نص</em></span></li>
+    <li><span class="nm">مشكل مشاوي</span><span class="pr"><span>850</span><em>كيلو</em><span>450</span><em>نص</em></span></li>
+  </ul>
+</section>
+
+<section id="burger">
+  <div class="sh"><b></b><h2>برجر على الفحم</h2><i></i></div>
+  <ul>
+    <li><span class="nm">برجر كلاسيك</span><span class="pr">115</span></li>
+    <li><span class="nm">برجر مشروم</span><span class="pr">150</span></li>
+    <li><span class="nm">برجر بيف بيكون</span><span class="pr">150</span></li>
+    <li><span class="nm">برجر دبل تشيز</span><span class="pr">160</span></li>
+    <li><span class="nm">برجر ديناميت</span><span class="pr">155</span></li>
+    <li><span class="nm">برجر تشيكن تشيز</span><span class="pr">130</span></li>
+    <li><span class="nm">برجر طرب</span><span class="pr">160</span></li>
+  </ul>
+</section>
+
+<section id="drinks">
+  <div class="sh"><b></b><h2>المشاريب</h2><i></i></div>
+  <ul>
+    <li><span class="nm">بيسكي</span><span class="pr">10</span></li>
+    <li><span class="nm">مياه صغيرة</span><span class="pr">10</span></li>
+    <li><span class="nm">مياه كبيرة</span><span class="pr">20</span></li>
+    <li><span class="nm">كانز شاقي</span><span class="pr">25</span></li>
+    <li><span class="nm">لتر ساقع</span><span class="pr">35</span></li>
+  </ul>
+</section>
+
+<section id="extras">
+  <div class="sh"><b></b><h2>الإضافات</h2><i></i></div>
+  <ul>
+    <li><span class="nm">باكيت بطاطس</span><span class="pr">20</span></li>
+    <li><span class="nm">طحينة متبلة</span><span class="pr">15</span></li>
+    <li><span class="nm">سلطة بلدي</span><span class="pr">15</span></li>
+    <li><span class="nm">طحينة</span><span class="pr">10</span></li>
+    <li><span class="nm">هالبينو</span><span class="pr">10</span></li>
+    <li><span class="nm">طبق أرز بسمتي</span><span class="pr">30</span></li>
+    <li><span class="nm">بابا غنوج</span><span class="pr">25</span></li>
+    <li><span class="nm">صوصات: باربيكيو · رانش · صوص في رغيف</span><span class="pr">15</span></li>
+  </ul>
+  <p class="note">الأسعار بالجنيه المصري</p>
+</section>
+
+<section id="contact" class="contact">
+  <div class="sh"><b></b><h2>العنوان والتواصل</h2><i></i></div>
+  <div class="cbox">
+    <p class="cl">كفر الدوار · شارع الحدائق · برج الصفوة · قبل المطافي</p>
+    <a class="cline" href="tel:01288880306">01288880306</a>
+    <div class="cta2">
+      <a class="btn btn-red" href="https://wa.me/201288880306">اطلب على واتساب</a>
+      <a class="btn btn-line" href="tel:01288880306">اتصل</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <a class="btn btn-red" href="https://wa.me/201288880306">اطلب دلوقتي على واتساب</a>
+</footer>
+</body>
+</html>
