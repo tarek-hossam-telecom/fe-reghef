@@ -1,4 +1,4 @@
-const CACHE = 'reghef-v2';
+const CACHE = 'reghef-v3';
 const SHELL = ['./', './index.html', './shop_front.jpg', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', (e) => {
