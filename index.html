@@ -126,6 +126,11 @@ li.d .pr{margin-top:1px}
 .preview::before{content:"◦";margin-inline-end:6px;color:var(--red)}
 .foot-row{display:flex;gap:8px;max-width:520px;margin:0 auto}
 .foot-row .btn{flex:1;padding:13px 10px;font-size:14px}
+
+.menu-fail{padding:26px 18px;border:1px dashed var(--line);border-radius:14px;text-align:center}
+.menu-fail p{margin:0 0 6px;font-size:15px;font-weight:700}
+.menu-fail__s{font-weight:400;font-size:13px;color:#9d9187}
+.menu-fail__b{margin-top:10px;padding:12px 18px;border-radius:12px;border:0;background:var(--red);color:#fff;font:inherit;font-weight:700}
 </style>
 </head>
 <body>
@@ -159,127 +164,7 @@ li.d .pr{margin-top:1px}
 
 
 <main>
-<section id="sand">
-  <div class="sh"><b></b><h2>سندوتشات</h2><i></i></div>
-  <ul>
-    <li data-order='{"id": "sand-1", "name": "كفتة", "price": 45}'><span class="nm">كفتة</span><span class="pr">45</span></li>
-    <li data-order='{"id": "sand-2", "name": "كفتة دابل", "price": 80}'><span class="nm">كفتة دابل</span><span class="pr">80</span></li>
-    <li data-order='{"id": "sand-3", "name": "كفتة فراخ", "price": 48}'><span class="nm">كفتة فراخ</span><span class="pr">48</span></li>
-    <li data-order='{"id": "sand-4", "name": "لحمة مشوية", "price": 75}'><span class="nm">لحمة مشوية</span><span class="pr">75</span></li>
-    <li data-order='{"id": "sand-5", "name": "طرب", "price": 80}'><span class="nm">طرب</span><span class="pr">80</span></li>
-    <li data-order='{"id": "sand-6", "name": "شيش", "price": 45}'><span class="nm">شيش</span><span class="pr">45</span></li>
-    <li data-order='{"id": "sand-7", "name": "شيش رانش", "price": 50}'><span class="nm">شيش رانش</span><span class="pr">50</span></li>
-    <li data-order='{"id": "sand-8", "name": "سجق", "price": 40}'><span class="nm">سجق</span><span class="pr">40</span></li>
-    <li data-order='{"id": "sand-9", "name": "كبدة", "price": 40}'><span class="nm">كبدة</span><span class="pr">40</span></li>
-    <li data-order='{"id": "sand-10", "name": "بانية مشوي", "price": 50}'><span class="nm">بانية مشوي</span><span class="pr">50</span></li>
-    <li data-order='{"id": "sand-11", "name": "قالبوظة", "price": 60}'><span class="nm">قالبوظة</span><span class="pr">60</span></li>
-  </ul>
-</section>
-
-<section id="roll">
-  <div class="sh"><b></b><h2>رول سندوتش</h2><i></i></div>
-  <ul>
-    <li data-order='{"id": "roll-12", "name": "كفتة", "price": 80}'><span class="nm">كفتة</span><span class="pr">80</span></li>
-    <li data-order='{"id": "roll-13", "name": "شيش", "price": 80}'><span class="nm">شيش</span><span class="pr">80</span></li>
-    <li data-order='{"id": "roll-14", "name": "فروج", "price": 90}'><span class="nm">فروج</span><span class="pr">90</span></li>
-    <li data-order='{"id": "roll-15", "name": "شاورما فراخ", "price": 85}'><span class="nm">شاورما فراخ</span><span class="pr">85</span></li>
-    <li data-order='{"id": "roll-16", "name": "شاورما لحمة", "price": 110}'><span class="nm">شاورما لحمة</span><span class="pr">110</span></li>
-  </ul>
-</section>
-
-<section id="weight">
-  <div class="sh"><b></b><h2>مشاوي بالوزن</h2><i></i></div>
-  <ul class="duo">
-    <li data-order='{"id": "weight-17", "name": "كفتة", "opts": [{"label": "كيلو", "price": 600}, {"label": "نص", "price": 350}]}'><span class="nm">كفتة</span><span class="pr"><span>600</span><em>كيلو</em><span>350</span><em>نص</em></span></li>
-    <li data-order='{"id": "weight-18", "name": "لحمة مشوية", "opts": [{"label": "كيلو", "price": 850}, {"label": "نص", "price": 450}]}'><span class="nm">لحمة مشوية</span><span class="pr"><span>850</span><em>كيلو</em><span>450</span><em>نص</em></span></li>
-    <li data-order='{"id": "weight-19", "name": "سجق مشوي", "opts": [{"label": "كيلو", "price": 450}, {"label": "نص", "price": 240}]}'><span class="nm">سجق مشوي</span><span class="pr"><span>450</span><em>كيلو</em><span>240</span><em>نص</em></span></li>
-    <li data-order='{"id": "weight-20", "name": "طرب مشوي", "opts": [{"label": "كيلو", "price": 850}, {"label": "نص", "price": 450}]}'><span class="nm">طرب مشوي</span><span class="pr"><span>850</span><em>كيلو</em><span>450</span><em>نص</em></span></li>
-    <li data-order='{"id": "weight-21", "name": "كبدة مشوية", "opts": [{"label": "كيلو", "price": 430}, {"label": "نص", "price": 220}]}'><span class="nm">كبدة مشوية</span><span class="pr"><span>430</span><em>كيلو</em><span>220</span><em>نص</em></span></li>
-    <li data-order='{"id": "weight-22", "name": "شيش", "opts": [{"label": "كيلو", "price": 500}, {"label": "نص", "price": 250}]}'><span class="nm">شيش</span><span class="pr"><span>500</span><em>كيلو</em><span>250</span><em>نص</em></span></li>
-    <li data-order='{"id": "weight-23", "name": "بانية مشوي", "opts": [{"label": "كيلو", "price": 500}, {"label": "نص", "price": 250}]}'><span class="nm">بانية مشوي</span><span class="pr"><span>500</span><em>كيلو</em><span>250</span><em>نص</em></span></li>
-    <li data-order='{"id": "weight-24", "name": "كباب بتلو", "opts": [{"label": "كيلو", "price": 850}, {"label": "نص", "price": 450}]}'><span class="nm">كباب بتلو</span><span class="pr"><span>850</span><em>كيلو</em><span>450</span><em>نص</em></span></li>
-    <li data-order='{"id": "weight-25", "name": "ريش مشوية ضاني", "opts": [{"label": "كيلو", "price": 900}, {"label": "نص", "price": 500}]}'><span class="nm">ريش مشوية ضاني</span><span class="pr"><span>900</span><em>كيلو</em><span>500</span><em>نص</em></span></li>
-    <li data-order='{"id": "weight-26", "name": "مشكل مشاوي", "opts": [{"label": "كيلو", "price": 850}, {"label": "نص", "price": 450}]}'><span class="nm">مشكل مشاوي</span><span class="pr"><span>850</span><em>كيلو</em><span>450</span><em>نص</em></span></li>
-  </ul>
-</section>
-
-<section id="mqblat">
-  <div class="sh"><b></b><h2>مقبلات</h2><i></i></div>
-  <ul>
-    <li data-order='{"id": "mqblat-27", "name": "٤ق سمبوسة لحمة", "price": 60}'><span class="nm">٤ق سمبوسة لحمة</span><span class="pr">60</span></li>
-    <li data-order='{"id": "mqblat-28", "name": "٤ق سمبوسة جبنة", "price": 60}'><span class="nm">٤ق سمبوسة جبنة</span><span class="pr">60</span></li>
-    <li data-order='{"id": "mqblat-29", "name": "٥ق ممبار بوبس", "price": 60}'><span class="nm">٥ق ممبار بوبس</span><span class="pr">60</span></li>
-  </ul>
-</section>
-
-<section id="drinks">
-  <div class="sh"><b></b><h2>مشاريب</h2><i></i></div>
-  <ul>
-    <li data-order='{"id": "drinks-30", "name": "بيسكي", "price": 10}'><span class="nm">بيسكي</span><span class="pr">10</span></li>
-    <li data-order='{"id": "drinks-31", "name": "مياه", "price": 10}'><span class="nm">مياه</span><span class="pr">10</span></li>
-    <li data-order='{"id": "drinks-32", "name": "كانز ساقعة", "price": 25}'><span class="nm">كانز ساقعة</span><span class="pr">25</span></li>
-    <li data-order='{"id": "drinks-33", "name": "براد شاي", "price": 25}'><span class="nm">براد شاي</span><span class="pr">25</span></li>
-    <li data-order='{"id": "drinks-34", "name": "لتر ساقع", "price": 30}'><span class="nm">لتر ساقع</span><span class="pr">30</span></li>
-  </ul>
-</section>
-
-<section id="extras">
-  <div class="sh"><b></b><h2>الإضافات</h2><i></i></div>
-  <ul>
-    <li data-order='{"id": "extras-35", "name": "باكت بطاطس", "price": 20}'><span class="nm">باكت بطاطس</span><span class="pr">20</span></li>
-    <li data-order='{"id": "extras-36", "name": "طحينة", "price": 10}'><span class="nm">طحينة</span><span class="pr">10</span></li>
-    <li data-order='{"id": "extras-37", "name": "طحام متبلة", "price": 15}'><span class="nm">طحام متبلة</span><span class="pr">15</span></li>
-    <li data-order='{"id": "extras-38", "name": "رانش", "price": 15}'><span class="nm">رانش</span><span class="pr">15</span></li>
-    <li data-order='{"id": "extras-39", "name": "سلطة بلدي", "price": 15}'><span class="nm">سلطة بلدي</span><span class="pr">15</span></li>
-    <li data-order='{"id": "extras-40", "name": "صوص باربيكيو", "price": 15}'><span class="nm">صوص باربيكيو</span><span class="pr">15</span></li>
-    <li data-order='{"id": "extras-41", "name": "صوص في رغيف", "price": 15}'><span class="nm">صوص في رغيف</span><span class="pr">15</span></li>
-  </ul>
-</section>
-
-<section id="meals">
-  <div class="sh"><b></b><h2>وجبات في رغيف</h2><i></i></div>
-  <ul>
-    <li data-order='{"id": "meals-42", "name": "كفتة", "desc": "٤ أصابع كفتة · رز بسمتي مدخن · طحينة · بطاطس · ٢ عيش", "price": 135}' class="d"><span class="tx"><span class="nm">كفتة</span><span class="ds">٤ أصابع كفتة · رز بسمتي مدخن · طحينة · بطاطس · ٢ عيش</span></span><span class="pr">135</span></li>
-    <li data-order='{"id": "meals-43", "name": "شيش", "desc": "٤ قطع شيش · رز بسمتي مدخن · طحينة · بطاطس · ٢ عيش", "price": 135}' class="d"><span class="tx"><span class="nm">شيش</span><span class="ds">٤ قطع شيش · رز بسمتي مدخن · طحينة · بطاطس · ٢ عيش</span></span><span class="pr">135</span></li>
-    <li data-order='{"id": "meals-44", "name": "بانية", "desc": "٢ قطعة بانية · رز بسمتي مدخن · طحينة · بطاطس · ٢ عيش", "price": 130}' class="d"><span class="tx"><span class="nm">بانية</span><span class="ds">٢ قطعة بانية · رز بسمتي مدخن · طحينة · بطاطس · ٢ عيش</span></span><span class="pr">130</span></li>
-    <li data-order='{"id": "meals-45", "name": "كفتة وشيش", "desc": "٢ صوابع كفتة · ٤ قطع شيش · رز بسمتي مدخن · طحينة · بطاطس · ٢ عيش", "price": 150}' class="d"><span class="tx"><span class="nm">كفتة وشيش</span><span class="ds">٢ صوابع كفتة · ٤ قطع شيش · رز بسمتي مدخن · طحينة · بطاطس · ٢ عيش</span></span><span class="pr">150</span></li>
-    <li data-order='{"id": "meals-46", "name": "ميكس جريل", "desc": "٢ صوابع كفتة · ٢ قطع شيش · ٢ شريحة لحمة · ٣ سجق · بطاطس · رز · طحينة · مخلل · عيش · رانش", "price": 240}' class="d"><span class="tx"><span class="nm">ميكس جريل</span><span class="ds">٢ صوابع كفتة · ٢ قطع شيش · ٢ شريحة لحمة · ٣ سجق · بطاطس · رز · طحينة · مخلل · عيش · رانش</span></span><span class="pr">240</span></li>
-    <li data-order='{"id": "meals-47", "name": "دجاج مشوي", "desc": "٢ شريحة بانية مشوي · ٤ قطع شيش · رز بسمتي · صوص رانش · مخلل · عيش", "price": 180}' class="d"><span class="tx"><span class="nm">دجاج مشوي</span><span class="ds">٢ شريحة بانية مشوي · ٤ قطع شيش · رز بسمتي · صوص رانش · مخلل · عيش</span></span><span class="pr">180</span></li>
-    <li data-order='{"id": "meals-48", "name": "فرخة مسحب ع الفحم", "price": 340}'><span class="nm">فرخة مسحب ع الفحم</span><span class="pr">340</span></li>
-    <li data-order='{"id": "meals-49", "name": "نص مسحب ع الفحم", "price": 190}'><span class="nm">نص مسحب ع الفحم</span><span class="pr">190</span></li>
-    <li data-order='{"id": "meals-50", "name": "فرخة مشوي ع الفحم", "price": 330}'><span class="nm">فرخة مشوي ع الفحم</span><span class="pr">330</span></li>
-    <li data-order='{"id": "meals-51", "name": "نص فرخة مشوي ع الفحم", "price": 180}'><span class="nm">نص فرخة مشوي ع الفحم</span><span class="pr">180</span></li>
-    <li data-order='{"id": "meals-52", "name": "ربع فرخة (ورك)", "price": 100}'><span class="nm">ربع فرخة (ورك)</span><span class="pr">100</span></li>
-    <li data-order='{"id": "meals-53", "name": "ربع فرخة (صدر)", "desc": "يقدم مع المشاوي: عيش · طحينة · بطاطس · سلطة بلدي · مخلل", "price": 120}' class="d"><span class="tx"><span class="nm">ربع فرخة (صدر)</span><span class="ds">يقدم مع المشاوي: عيش · طحينة · بطاطس · سلطة بلدي · مخلل</span></span><span class="pr">120</span></li>
-  </ul>
-</section>
-
-<section id="burger">
-  <div class="sh"><b></b><h2>برجر ع الفحم</h2><i></i></div>
-  <ul>
-    <li data-order='{"id": "burger-54", "name": "كلاسيك", "desc": "برجر مشوي على الفحم ١٥٠ جرام · امريكان تشيز · خس · خيار مخلل · صوص كلاسيك", "price": 110}' class="d"><span class="tx"><span class="nm">كلاسيك</span><span class="ds">برجر مشوي على الفحم ١٥٠ جرام · امريكان تشيز · خس · خيار مخلل · صوص كلاسيك</span></span><span class="pr">110</span></li>
-    <li data-order='{"id": "burger-55", "name": "مشروم", "desc": "برجر ١٥٠ جرام · امريكان تشيز · خس · خيار مخلل · صوص رانش · بصل مكرمل · مشروم فريش", "price": 140}' class="d"><span class="tx"><span class="nm">مشروم</span><span class="ds">برجر ١٥٠ جرام · امريكان تشيز · خس · خيار مخلل · صوص رانش · بصل مكرمل · مشروم فريش</span></span><span class="pr">140</span></li>
-    <li data-order='{"id": "burger-56", "name": "بيف بيكون", "desc": "برجر ١٥٠ جرام · امريكان تشيز · خس · خيار مخلل · صوص تكساس · شريحة بيف بيكون", "price": 140}' class="d"><span class="tx"><span class="nm">بيف بيكون</span><span class="ds">برجر ١٥٠ جرام · امريكان تشيز · خس · خيار مخلل · صوص تكساس · شريحة بيف بيكون</span></span><span class="pr">140</span></li>
-    <li data-order='{"id": "burger-57", "name": "دبل تشيز", "desc": "برجر ٢٢٠ جرام محشية جبنة · امريكان تشيز · خس · خيار مخلل · صوص تكساس · بيف بيكون", "price": 160}' class="d"><span class="tx"><span class="nm">دبل تشيز</span><span class="ds">برجر ٢٢٠ جرام محشية جبنة · امريكان تشيز · خس · خيار مخلل · صوص تكساس · بيف بيكون</span></span><span class="pr">160</span></li>
-    <li data-order='{"id": "burger-58", "name": "ديناميت", "desc": "برجر ٢٢٠ جرام محشية جبنة · امريكان تشيز · خس · خيار مخلل · ديناميت صوس · فلفل هالبينو", "price": 155}' class="d"><span class="tx"><span class="nm">ديناميت</span><span class="ds">برجر ٢٢٠ جرام محشية جبنة · امريكان تشيز · خس · خيار مخلل · ديناميت صوس · فلفل هالبينو</span></span><span class="pr">155</span></li>
-    <li data-order='{"id": "burger-59", "name": "تشيكن تشيز", "desc": "قطعة فراخ مشوية على الفحم · أمريكان تشيز · خس · خيار مخلل · صوص رانش", "price": 130}' class="d"><span class="tx"><span class="nm">تشيكن تشيز</span><span class="ds">قطعة فراخ مشوية على الفحم · أمريكان تشيز · خس · خيار مخلل · صوص رانش</span></span><span class="pr">130</span></li>
-    <li data-order='{"id": "burger-60", "name": "طرب", "desc": "قطعة طرب ١٥٠ جرام · أمريكان تشيز · خس · خيار مخلل · صوص تكساس", "price": 160}' class="d"><span class="tx"><span class="nm">طرب</span><span class="ds">قطعة طرب ١٥٠ جرام · أمريكان تشيز · خس · خيار مخلل · صوص تكساس</span></span><span class="pr">160</span></li>
-  </ul>
-</section>
-
-<section id="hawawshi">
-  <div class="sh"><b></b><h2>حواوشي ع الفحم</h2><i></i></div>
-  <ul>
-    <li data-order='{"id": "hawawshi-61", "name": "لحمة", "price": 50}'><span class="nm">لحمة</span><span class="pr">50</span></li>
-    <li data-order='{"id": "hawawshi-62", "name": "لحمة ميكس جن", "price": 70}'><span class="nm">لحمة ميكس جن</span><span class="pr">70</span></li>
-    <li data-order='{"id": "hawawshi-63", "name": "لحمة وش جبنة", "price": 70}'><span class="nm">لحمة وش جبنة</span><span class="pr">70</span></li>
-    <li data-order='{"id": "hawawshi-64", "name": "سجق", "price": 50}'><span class="nm">سجق</span><span class="pr">50</span></li>
-    <li data-order='{"id": "hawawshi-65", "name": "سجق ميكس جن", "price": 70}'><span class="nm">سجق ميكس جن</span><span class="pr">70</span></li>
-    <li data-order='{"id": "hawawshi-66", "name": "سجق وش جبنة", "price": 70}'><span class="nm">سجق وش جبنة</span><span class="pr">70</span></li>
-    <li data-order='{"id": "hawawshi-67", "name": "ميكس لحوم", "price": 80}'><span class="nm">ميكس لحوم</span><span class="pr">80</span></li>
-    <li data-order='{"id": "hawawshi-68", "name": "ميكس لحمة وسجق", "price": 60}'><span class="nm">ميكس لحمة وسجق</span><span class="pr">60</span></li>
-  </ul>
-</section>
+<div id="menuList"></div>
 
 <p class="note">إضافة ١٠٪ خدمة صالة</p>
 
@@ -337,5 +222,38 @@ window.SHOP_ORDER = {
 };
 </script>
 <script src="./order.js?v=661df835" defer></script>
+
+<script>
+/* المنيو نفسه في menu.json. الصفحة بترسمه بنفس الشكل ده. */
+window.SHOP_MENU = {
+  src: "menu.json",
+  target: "#menuList",
+  render: function (data, h) {
+    return (data.sections || []).map(function (sec) {
+      var duo = (sec.items || []).some(function (it) { return it.sizes && it.sizes.length; });
+      var lis = (sec.items || []).map(function (it) {
+        var od = { id: it.id, name: it.name };
+        if (it.price != null) od.price = it.price;
+        if (it.sizes) od.opts = it.sizes;
+        if (it.soldOut) od.out = true;
+        var attr = " data-order='" + JSON.stringify(od).replace(/'/g, "&#39;") + "'";
+        if (it.sizes) {
+          return "<li" + attr + '><span class="nm">' + h(it.name) + '</span><span class="pr">' +
+            it.sizes.map(function (z) { return "<span>" + z.price + "</span><em>" + h(z.label) + "</em>"; }).join("") +
+            "</span></li>";
+        }
+        if (it.desc) {
+          return '<li class="d"' + attr + '><span class="tx"><span class="nm">' + h(it.name) +
+            '</span><span class="ds">' + h(it.desc) + '</span></span><span class="pr">' + it.price + "</span></li>";
+        }
+        return "<li" + attr + '><span class="nm">' + h(it.name) + '</span><span class="pr">' + it.price + "</span></li>";
+      }).join("");
+      return '<section id="' + h(sec.id) + '"><div class="sh"><b></b><h2>' + h(sec.title) +
+        '</h2><i></i></div><ul' + (duo ? ' class="duo"' : "") + ">" + lis + "</ul></section>";
+    }).join("");
+  }
+};
+</script>
+<script src="./menu.js" defer></script>
 </body>
 </html>

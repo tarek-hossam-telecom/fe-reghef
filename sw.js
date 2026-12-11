@@ -2,7 +2,7 @@
    Network-first: every request goes to the network and the fresh copy is stored.
    The cache is only a fallback for when the phone is offline, so a new deploy is
    never hidden behind an old cached page. */
-const CACHE = 'reghef-v7';
+const CACHE = 'reghef-v8';
 const SHELL = ['./', './index.html', './shop_front.jpg', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', (e) => {
