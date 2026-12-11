@@ -237,16 +237,18 @@ window.SHOP_MENU = {
         if (it.sizes) od.opts = it.sizes;
         if (it.soldOut) od.out = true;
         var attr = " data-order='" + JSON.stringify(od).replace(/'/g, "&#39;") + "'";
+        var thumb = '<span class="oo-thumb' + (it.image ? "" : " oo-thumb--none") + '" aria-hidden="true">' +
+          (it.image ? '<img src="' + h(it.image) + '" alt="" loading="lazy">' : "") + "</span>";
         if (it.sizes) {
-          return "<li" + attr + '><span class="nm">' + h(it.name) + '</span><span class="pr">' +
+          return "<li" + attr + ">" + thumb + '<span class="nm">' + h(it.name) + '</span><span class="pr">' +
             it.sizes.map(function (z) { return "<span>" + z.price + "</span><em>" + h(z.label) + "</em>"; }).join("") +
             "</span></li>";
         }
         if (it.desc) {
-          return '<li class="d"' + attr + '><span class="tx"><span class="nm">' + h(it.name) +
+          return '<li class="d"' + attr + '>' + thumb + '<span class="tx"><span class="nm">' + h(it.name) +
             '</span><span class="ds">' + h(it.desc) + '</span></span><span class="pr">' + it.price + "</span></li>";
         }
-        return "<li" + attr + '><span class="nm">' + h(it.name) + '</span><span class="pr">' + it.price + "</span></li>";
+        return "<li" + attr + ">" + thumb + '<span class="nm">' + h(it.name) + '</span><span class="pr">' + it.price + "</span></li>";
       }).join("");
       return '<section id="' + h(sec.id) + '"><div class="sh"><b></b><h2>' + h(sec.title) +
         '</h2><i></i></div><ul' + (duo ? ' class="duo"' : "") + ">" + lis + "</ul></section>";

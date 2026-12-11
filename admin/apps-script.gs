@@ -2,7 +2,7 @@
  * منيو في رغيف — نشر المنيو من جوجل شيت على الموقع
  * ------------------------------------------------------------------
  * الشيت: صف لكل صنف. الصف الأول عناوين بالأسماء دي بالظبط:
- * section_id | section_title | name | desc | price | size1_label | size1_price | size2_label | size2_price | sold_out | hidden
+ * section_id | section_title | name | desc | price | size1_label | size1_price | size2_label | size2_price | sold_out | hidden | image
  *
  * - section_id: معرّف القسم بالإنجليزي بدون مسافات (sand, roll, weight…). الأصناف اللي ليها نفس الـ id تتحط في قسم واحد.
  * - section_title: اسم القسم اللي يظهر للعميل.
@@ -10,6 +10,7 @@
  * - size1_label / size1_price و size2_…: للأحجام (كيلو / نص، سنقل / دبل). لو اتملّوا، price بتتساب فاضية.
  * - sold_out: TRUE لو الصنف خلص — بيظهر رمادي وعليه «خلص» ومش بيتضاف للطلب.
  * - hidden: TRUE لو الصنف مش عايزه يظهر خالص.
+ * - image: رابط صورة الصنف (https://… أو img/اسم-الصورة.jpg لو الصورة مرفوعة في الريبو). سيبها فاضية لو مفيش صورة — المكان بيفضل فاضي بهدوء.
  *
  * الإعداد مرة واحدة: Project Settings → Script properties → أضف GITHUB_TOKEN بتوكن GitHub.
  */
@@ -22,7 +23,7 @@ var CFG = {
   currency: "جنيه"
 };
 
-var HEADER = ["section_id", "section_title", "name", "desc", "price", "size1_label", "size1_price", "size2_label", "size2_price", "sold_out", "hidden"];
+var HEADER = ["section_id", "section_title", "name", "desc", "price", "size1_label", "size1_price", "size2_label", "size2_price", "sold_out", "hidden", "image"];
 
 function onOpen() {
   SpreadsheetApp.getUi().createMenu("المنيو")
@@ -70,6 +71,8 @@ function buildJson_() {
       item.price = Number(v("price")) || 0;
     }
     item.soldOut = String(v("sold_out")).toUpperCase() === "TRUE";
+    var img = String(v("image")).trim();
+    if (img) item.image = img;
     index[sid].items.push(item);
   });
 
