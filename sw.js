@@ -1,8 +1,17 @@
-const CACHE = 'reghef-v6';
-const SHELL = ['./', './index.html', './shop_front.jpg', './icon-192.png', './icon-512.png', './order.js', './order.css'];
+/* Fe Reghef service worker.
+   Network-first: every request goes to the network and the fresh copy is stored.
+   The cache is only a fallback for when the phone is offline, so a new deploy is
+   never hidden behind an old cached page. */
+const CACHE = 'reghef-v7';
+const SHELL = ['./', './index.html', './shop_front.jpg', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', (e) => {
-  e.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting()));
+  e.waitUntil(
+    caches.open(CACHE)
+      .then((c) => c.addAll(SHELL))
+      .catch(() => {})
+      .then(() => self.skipWaiting())
+  );
 });
 
 self.addEventListener('activate', (e) => {
@@ -14,15 +23,24 @@ self.addEventListener('activate', (e) => {
 });
 
 self.addEventListener('fetch', (e) => {
-  if (e.request.method !== 'GET') return;
+  const req = e.request;
+  if (req.method !== 'GET') return;
+
+  let url;
+  try { url = new URL(req.url); } catch (err) { return; }
+  if (url.origin !== self.location.origin) return;
+
   e.respondWith(
-    caches.match(e.request).then((hit) => {
-      if (hit) return hit;
-      return fetch(e.request).then((res) => {
-        const copy = res.clone();
-        caches.open(CACHE).then((c) => c.put(e.request, copy)).catch(() => {});
+    fetch(req, { cache: 'no-cache' })
+      .then((res) => {
+        if (res && res.ok) {
+          const copy = res.clone();
+          caches.open(CACHE).then((c) => c.put(req, copy)).catch(() => {});
+        }
         return res;
-      }).catch(() => caches.match('./index.html'));
-    })
+      })
+      .catch(() => caches.match(req, { ignoreSearch: true })
+        .then((hit) => hit || caches.match('./index.html'))
+        .then((hit) => hit || Response.error()))
   );
 });
