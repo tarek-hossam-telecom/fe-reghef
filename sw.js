@@ -1,5 +1,5 @@
-const CACHE = 'reghef-v3';
-const SHELL = ['./', './index.html', './shop_front.jpg', './icon-192.png', './icon-512.png'];
+const CACHE = 'reghef-v4';
+const SHELL = ['./', './index.html', './shop_front.jpg', './icon-192.png', './icon-512.png', './order.js', './order.css'];
 
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting()));
