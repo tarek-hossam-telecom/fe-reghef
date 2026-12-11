@@ -107,6 +107,14 @@ html.oo-lock { overflow: hidden; }
 }
 .oo-body { padding: 14px 16px calc(20px + env(safe-area-inset-bottom, 0px)); overflow-y: auto; -webkit-overflow-scrolling: touch; }
 
+/* page-level element styles (li, ul, span...) must not leak into the sheet */
+.oo-sheet ul { margin: 0; padding: 0; list-style: none; }
+.oo-sheet li { display: flex; align-items: center; gap: 10px; padding: 12px; background: none;
+  border: 1px solid var(--oo-line); border-radius: 14px; }
+.oo-sheet p, .oo-sheet h2, .oo-sheet h3, .oo-sheet small, .oo-sheet b, .oo-sheet span { color: inherit; }
+.oo-sheet button, .oo-sheet input, .oo-sheet select, .oo-sheet textarea { font-family: inherit; }
+.oo-sheet img { max-width: 100%; }
+
 /* ---------------------------------------------------------------- views */
 .oo-item__n { margin: 2px 0 6px; font-size: 19px; font-weight: 800; }
 .oo-item__d { margin: 0 0 10px; font-size: 13.5px; color: var(--oo-mut); line-height: 1.7; }
