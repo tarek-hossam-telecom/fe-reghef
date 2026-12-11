@@ -10,78 +10,67 @@
      "id": "sand-1",
      "name": "كفتة",
      "price": 45,
-     "soldOut": false,
-     "image": ""
+     "soldOut": false
     },
     {
      "id": "sand-2",
      "name": "كفتة دابل",
      "price": 80,
-     "soldOut": false,
-     "image": ""
+     "soldOut": false
     },
     {
      "id": "sand-3",
      "name": "كفتة فراخ",
      "price": 48,
-     "soldOut": false,
-     "image": ""
+     "soldOut": false
     },
     {
      "id": "sand-4",
      "name": "لحمة مشوية",
      "price": 75,
-     "soldOut": false,
-     "image": ""
+     "soldOut": false
     },
     {
      "id": "sand-5",
      "name": "طرب",
      "price": 80,
-     "soldOut": false,
-     "image": ""
+     "soldOut": false
     },
     {
      "id": "sand-6",
      "name": "شيش",
      "price": 45,
-     "soldOut": false,
-     "image": ""
+     "soldOut": false
     },
     {
      "id": "sand-7",
      "name": "شيش رانش",
      "price": 50,
-     "soldOut": false,
-     "image": ""
+     "soldOut": false
     },
     {
      "id": "sand-8",
      "name": "سجق",
      "price": 40,
-     "soldOut": false,
-     "image": ""
+     "soldOut": false
     },
     {
      "id": "sand-9",
      "name": "كبدة",
      "price": 40,
-     "soldOut": false,
-     "image": ""
+     "soldOut": false
     },
     {
      "id": "sand-10",
      "name": "بانية مشوي",
      "price": 50,
-     "soldOut": false,
-     "image": ""
+     "soldOut": false
     },
     {
      "id": "sand-11",
      "name": "قالبوظة",
      "price": 60,
-     "soldOut": false,
-     "image": ""
+     "soldOut": false
     }
    ]
   },
@@ -93,36 +82,31 @@
      "id": "roll-12",
      "name": "كفتة",
      "price": 80,
-     "soldOut": false,
-     "image": ""
+     "soldOut": false
     },
     {
      "id": "roll-13",
      "name": "شيش",
      "price": 80,
-     "soldOut": false,
-     "image": ""
+     "soldOut": false
     },
     {
      "id": "roll-14",
      "name": "فروج",
      "price": 90,
-     "soldOut": false,
-     "image": ""
+     "soldOut": false
     },
     {
      "id": "roll-15",
      "name": "شاورما فراخ",
      "price": 85,
-     "soldOut": false,
-     "image": ""
+     "soldOut": false
     },
     {
      "id": "roll-16",
      "name": "شاورما لحمة",
      "price": 110,
-     "soldOut": false,
-     "image": ""
+     "soldOut": false
     }
    ]
   },
@@ -143,8 +127,7 @@
        "price": 350
       }
      ],
-     "soldOut": false,
-     "image": ""
+     "soldOut": false
     },
     {
      "id": "weight-18",
@@ -159,8 +142,7 @@
        "price": 450
       }
      ],
-     "soldOut": false,
-     "image": ""
+     "soldOut": false
     },
     {
      "id": "weight-19",
@@ -175,8 +157,7 @@
        "price": 240
       }
      ],
-     "soldOut": false,
-     "image": ""
+     "soldOut": false
     },
     {
      "id": "weight-20",
@@ -191,8 +172,7 @@
        "price": 450
       }
      ],
-     "soldOut": false,
-     "image": ""
+     "soldOut": false
     },
     {
      "id": "weight-21",
@@ -207,8 +187,7 @@
        "price": 220
       }
      ],
-     "soldOut": false,
-     "image": ""
+     "soldOut": false
     },
     {
      "id": "weight-22",
@@ -223,8 +202,7 @@
        "price": 250
       }
      ],
-     "soldOut": false,
-     "image": ""
+     "soldOut": false
     },
     {
      "id": "weight-23",
@@ -239,8 +217,7 @@
        "price": 250
       }
      ],
-     "soldOut": false,
-     "image": ""
+     "soldOut": false
     },
     {
      "id": "weight-24",
@@ -255,8 +232,7 @@
        "price": 450
       }
      ],
-     "soldOut": false,
-     "image": ""
+     "soldOut": false
     },
     {
      "id": "weight-25",
@@ -271,8 +247,7 @@
        "price": 500
       }
      ],
-     "soldOut": false,
-     "image": ""
+     "soldOut": false
     },
     {
      "id": "weight-26",
@@ -287,8 +262,7 @@
        "price": 450
       }
      ],
-     "soldOut": false,
-     "image": ""
+     "soldOut": false
     }
    ]
   },
@@ -300,22 +274,19 @@
      "id": "mqblat-27",
      "name": "٤ق سمبوسة لحمة",
      "price": 60,
-     "soldOut": false,
-     "image": ""
+     "soldOut": false
     },
     {
      "id": "mqblat-28",
      "name": "٤ق سمبوسة جبنة",
      "price": 60,
-     "soldOut": false,
-     "image": ""
+     "soldOut": false
     },
     {
      "id": "mqblat-29",
      "name": "٥ق ممبار بوبس",
      "price": 60,
-     "soldOut": false,
-     "image": ""
+     "soldOut": false
     }
    ]
   },
@@ -327,36 +298,31 @@
      "id": "drinks-30",
      "name": "بيسكي",
      "price": 10,
-     "soldOut": false,
-     "image": ""
+     "soldOut": false
     },
     {
      "id": "drinks-31",
      "name": "مياه",
      "price": 10,
-     "soldOut": false,
-     "image": ""
+     "soldOut": false
     },
     {
      "id": "drinks-32",
      "name": "كانز ساقعة",
      "price": 25,
-     "soldOut": false,
-     "image": ""
+     "soldOut": false
     },
     {
      "id": "drinks-33",
      "name": "براد شاي",
      "price": 25,
-     "soldOut": false,
-     "image": ""
+     "soldOut": false
     },
     {
      "id": "drinks-34",
      "name": "لتر ساقع",
      "price": 30,
-     "soldOut": false,
-     "image": ""
+     "soldOut": false
     }
    ]
   },
@@ -368,50 +334,43 @@
      "id": "extras-35",
      "name": "باكت بطاطس",
      "price": 20,
-     "soldOut": false,
-     "image": ""
+     "soldOut": false
     },
     {
      "id": "extras-36",
      "name": "طحينة",
      "price": 10,
-     "soldOut": false,
-     "image": ""
+     "soldOut": false
     },
     {
      "id": "extras-37",
      "name": "طحام متبلة",
      "price": 15,
-     "soldOut": false,
-     "image": ""
+     "soldOut": false
     },
     {
      "id": "extras-38",
      "name": "رانش",
      "price": 15,
-     "soldOut": false,
-     "image": ""
+     "soldOut": false
     },
     {
      "id": "extras-39",
      "name": "سلطة بلدي",
      "price": 15,
-     "soldOut": false,
-     "image": ""
+     "soldOut": false
     },
     {
      "id": "extras-40",
      "name": "صوص باربيكيو",
      "price": 15,
-     "soldOut": false,
-     "image": ""
+     "soldOut": false
     },
     {
      "id": "extras-41",
      "name": "صوص في رغيف",
      "price": 15,
-     "soldOut": false,
-     "image": ""
+     "soldOut": false
     }
    ]
   },
@@ -424,91 +383,79 @@
      "name": "كفتة",
      "desc": "٤ أصابع كفتة · رز بسمتي مدخن · طحينة · بطاطس · ٢ عيش",
      "price": 135,
-     "soldOut": false,
-     "image": ""
+     "soldOut": false
     },
     {
      "id": "meals-43",
      "name": "شيش",
      "desc": "٤ قطع شيش · رز بسمتي مدخن · طحينة · بطاطس · ٢ عيش",
      "price": 135,
-     "soldOut": false,
-     "image": ""
+     "soldOut": false
     },
     {
      "id": "meals-44",
      "name": "بانية",
      "desc": "٢ قطعة بانية · رز بسمتي مدخن · طحينة · بطاطس · ٢ عيش",
      "price": 130,
-     "soldOut": false,
-     "image": ""
+     "soldOut": false
     },
     {
      "id": "meals-45",
      "name": "كفتة وشيش",
      "desc": "٢ صوابع كفتة · ٤ قطع شيش · رز بسمتي مدخن · طحينة · بطاطس · ٢ عيش",
      "price": 150,
-     "soldOut": false,
-     "image": ""
+     "soldOut": false
     },
     {
      "id": "meals-46",
      "name": "ميكس جريل",
      "desc": "٢ صوابع كفتة · ٢ قطع شيش · ٢ شريحة لحمة · ٣ سجق · بطاطس · رز · طحينة · مخلل · عيش · رانش",
      "price": 240,
-     "soldOut": false,
-     "image": ""
+     "soldOut": false
     },
     {
      "id": "meals-47",
      "name": "دجاج مشوي",
      "desc": "٢ شريحة بانية مشوي · ٤ قطع شيش · رز بسمتي · صوص رانش · مخلل · عيش",
      "price": 180,
-     "soldOut": false,
-     "image": ""
+     "soldOut": false
     },
     {
      "id": "meals-48",
      "name": "فرخة مسحب ع الفحم",
      "price": 340,
-     "soldOut": false,
-     "image": ""
+     "soldOut": false
     },
     {
      "id": "meals-49",
      "name": "نص مسحب ع الفحم",
      "price": 190,
-     "soldOut": false,
-     "image": ""
+     "soldOut": false
     },
     {
      "id": "meals-50",
      "name": "فرخة مشوي ع الفحم",
      "price": 330,
-     "soldOut": false,
-     "image": ""
+     "soldOut": false
     },
     {
      "id": "meals-51",
      "name": "نص فرخة مشوي ع الفحم",
      "price": 180,
-     "soldOut": false,
-     "image": ""
+     "soldOut": false
     },
     {
      "id": "meals-52",
      "name": "ربع فرخة (ورك)",
      "price": 100,
-     "soldOut": false,
-     "image": ""
+     "soldOut": false
     },
     {
      "id": "meals-53",
      "name": "ربع فرخة (صدر)",
      "desc": "يقدم مع المشاوي: عيش · طحينة · بطاطس · سلطة بلدي · مخلل",
      "price": 120,
-     "soldOut": false,
-     "image": ""
+     "soldOut": false
     }
    ]
   },
@@ -521,56 +468,49 @@
      "name": "كلاسيك",
      "desc": "برجر مشوي على الفحم ١٥٠ جرام · امريكان تشيز · خس · خيار مخلل · صوص كلاسيك",
      "price": 110,
-     "soldOut": false,
-     "image": ""
+     "soldOut": false
     },
     {
      "id": "burger-55",
      "name": "مشروم",
      "desc": "برجر ١٥٠ جرام · امريكان تشيز · خس · خيار مخلل · صوص رانش · بصل مكرمل · مشروم فريش",
      "price": 140,
-     "soldOut": false,
-     "image": ""
+     "soldOut": false
     },
     {
      "id": "burger-56",
      "name": "بيف بيكون",
      "desc": "برجر ١٥٠ جرام · امريكان تشيز · خس · خيار مخلل · صوص تكساس · شريحة بيف بيكون",
      "price": 140,
-     "soldOut": false,
-     "image": ""
+     "soldOut": false
     },
     {
      "id": "burger-57",
      "name": "دبل تشيز",
      "desc": "برجر ٢٢٠ جرام محشية جبنة · امريكان تشيز · خس · خيار مخلل · صوص تكساس · بيف بيكون",
      "price": 160,
-     "soldOut": false,
-     "image": ""
+     "soldOut": false
     },
     {
      "id": "burger-58",
      "name": "ديناميت",
      "desc": "برجر ٢٢٠ جرام محشية جبنة · امريكان تشيز · خس · خيار مخلل · ديناميت صوس · فلفل هالبينو",
      "price": 155,
-     "soldOut": false,
-     "image": ""
+     "soldOut": false
     },
     {
      "id": "burger-59",
      "name": "تشيكن تشيز",
      "desc": "قطعة فراخ مشوية على الفحم · أمريكان تشيز · خس · خيار مخلل · صوص رانش",
      "price": 130,
-     "soldOut": false,
-     "image": ""
+     "soldOut": false
     },
     {
      "id": "burger-60",
      "name": "طرب",
      "desc": "قطعة طرب ١٥٠ جرام · أمريكان تشيز · خس · خيار مخلل · صوص تكساس",
      "price": 160,
-     "soldOut": false,
-     "image": ""
+     "soldOut": false
     }
    ]
   },
@@ -582,57 +522,49 @@
      "id": "hawawshi-61",
      "name": "لحمة",
      "price": 50,
-     "soldOut": false,
-     "image": ""
+     "soldOut": false
     },
     {
      "id": "hawawshi-62",
      "name": "لحمة ميكس جن",
      "price": 70,
-     "soldOut": false,
-     "image": ""
+     "soldOut": false
     },
     {
      "id": "hawawshi-63",
      "name": "لحمة وش جبنة",
      "price": 70,
-     "soldOut": false,
-     "image": ""
+     "soldOut": false
     },
     {
      "id": "hawawshi-64",
      "name": "سجق",
      "price": 50,
-     "soldOut": false,
-     "image": ""
+     "soldOut": false
     },
     {
      "id": "hawawshi-65",
      "name": "سجق ميكس جن",
      "price": 70,
-     "soldOut": false,
-     "image": ""
+     "soldOut": false
     },
     {
      "id": "hawawshi-66",
      "name": "سجق وش جبنة",
      "price": 70,
-     "soldOut": false,
-     "image": ""
+     "soldOut": false
     },
     {
      "id": "hawawshi-67",
      "name": "ميكس لحوم",
      "price": 80,
-     "soldOut": false,
-     "image": ""
+     "soldOut": false
     },
     {
      "id": "hawawshi-68",
      "name": "ميكس لحمة وسجق",
      "price": 60,
-     "soldOut": false,
-     "image": ""
+     "soldOut": false
     }
    ]
   }
