@@ -310,7 +310,9 @@
     var searching = !!(qi && norm(qi.value));
     var secs = root.querySelectorAll(CFG.sectionSelector || "section");
     for (var i = 0; i < secs.length; i++) {
-      var sec = secs[i], els = sec.querySelectorAll("[data-order]"), live = 0;
+      var sec = secs[i];
+      if (CFG.itemContainer && !sec.querySelector(CFG.itemContainer)) continue;
+      var els = sec.querySelectorAll("[data-order]"), live = 0;
       for (var j = 0; j < els.length; j++) {
         var d = readItem(els[j]);
         if (d && !isOut(d)) live++;
